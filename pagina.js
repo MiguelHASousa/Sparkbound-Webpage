@@ -82,7 +82,7 @@ const MUNDOS = [
   ["celestina", "Órbita de Celestina", "nova", "#8fa9ff", "Salte entre asteroides com um terço da gravidade."]
 ];
 const trilho = $("trilho");
-trilho.innerHTML = MUNDOS.map(([id, n, s, cor, t]) => `<article style="--cor:${cor}"><img src="mundos/${id}.jpg" alt="Combate em ${n}" loading="lazy" width="1440" height="728"><div><img src="sparks/${s}.png" alt="${SPARKS[s]}" width="256" height="256"><h3>${n}</h3><p>${t}</p></div></article>`).join("");
+trilho.innerHTML = MUNDOS.map(([id, n, s, cor, t]) => `<article style="--cor:${cor}"><img src="mundos/${id}.jpg" alt="Combate em ${n}" loading="lazy" width="1600" height="808"><div><img src="sparks/${s}.png" alt="${SPARKS[s]}" width="256" height="256"><h3>${n}</h3><p>${t}</p></div></article>`).join("");
 const andar = d => trilho.scrollBy({ left: d * (trilho.firstElementChild.offsetWidth + 18), behavior: calmo ? "auto" : "smooth" });
 $("ant").onclick = () => andar(-1);
 $("seg").onclick = () => andar(1);

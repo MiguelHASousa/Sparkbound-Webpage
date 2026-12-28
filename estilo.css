@@ -88,6 +88,7 @@ figure img{width:100%;border-radius:20px;object-fit:cover;aspect-ratio:16/9}
 .grande{grid-row:span 2}
 .grande img{flex:1;aspect-ratio:auto;min-height:300px}
 figcaption{padding:14px 6px 0}
+.trio{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:inherit}
 
 /* Instalar */
 .baixar{background:var(--ceu);padding:clamp(56px,7vw,100px) var(--lado);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,6vw,90px);align-items:center;justify-content:center}
@@ -136,6 +137,6 @@ dialog video{display:block;width:100%;aspect-ratio:16/9;background:#000;border-r
   .pausa{right:10px}
   .trilho div{grid-template-columns:52px minmax(0,1fr);padding:14px 16px 18px;column-gap:12px}
   .trilho div img{width:52px}
-  .vale{grid-template-columns:minmax(0,1fr)}
+  .vale,.trio{grid-template-columns:minmax(0,1fr)}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

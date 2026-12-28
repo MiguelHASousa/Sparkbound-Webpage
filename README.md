@@ -25,7 +25,13 @@ Por esta ordem, para o botão nunca apontar para um arquivo que ainda não exist
 |---|---|
 | `midia` | Vídeo de abertura em dois tamanhos (celular e Full HD), trailer e ícone |
 | `historia` | Imagens da seção História |
-| `mundos` | Imagens dos oito mundos e do Vale |
+| `mundos` | Imagens dos oito mundos, do Vale e das regiões de fora |
 | `sparks` | Ícones das Sparks |
 
-O vídeo de abertura foi renderizado a partir da cinemática do jogo, nos planos `v6`, `v7` e `va`, em 16:9 e sem as barras de cinema.
+## Refazer os vídeos e as imagens
+
+Tudo sai do repositório do jogo.
+
+- **Trailer:** `tools/trailer/gravar.sh final` e `tools/trailer/montar.sh`, com as sementes de `tools/trailer/roteiro.txt`. Para a página, o vídeo passa a 1080p, 30 fps e cerca de 44 MB, em dois passos do `ffmpeg`.
+- **Imagens de `mundos`:** `tools/trailer/gravar.sh site quartzo:1 ...` filma as mesmas cenas sem interface e tira dez fotografias por segundo. As dos mundos são recortes de 1600x808.
+- **Abertura e `historia`:** ramo `claude/abertura-figurino`, com `trailer/render.sh` e `trailer/monta_abertura.sh` (Blender 5.3). São os planos `v6`, `v7` e `va` da cinemática, em 16:9 e sem as barras de cinema.
