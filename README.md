@@ -10,14 +10,14 @@ npx serve .
 
 ## Publicar uma versão nova do jogo
 
-1. Criar a Release com o instalador e o `.sha256` que o `tools/empacotar.sh` do jogo deixa em `build/instalador`:
+1. Criar a Release com os instaladores de Windows (`.exe`) e Linux (`.run`) e os `.sha256` que o `tools/empacotar.sh` do jogo deixa em `build/instalador`:
 
    ```
-   gh release create vX.Y.Z Sparkbound-Setup-X.Y.Z.exe Sparkbound-Setup-X.Y.Z.exe.sha256 --title "Sparkbound X.Y.Z"
+   gh release create vX.Y.Z Sparkbound-Setup-X.Y.Z.exe Sparkbound-Setup-X.Y.Z.exe.sha256 Sparkbound-Setup-X.Y.Z.run Sparkbound-Setup-X.Y.Z.run.sha256 --title "Sparkbound X.Y.Z"
    ```
-2. Atualizar o `versao.js`: número, nome do arquivo, tamanho, SHA-256 e link. Nada mais na página muda.
+2. Atualizar o `versao.js`: o número e, para cada sistema, nome do arquivo, tamanho, SHA-256 e link. Nada mais na página muda.
 
-Por esta ordem, para o botão nunca apontar para um arquivo que ainda não existe. O instalador não entra no Git: passa dos 100 MB que o GitHub aceita por arquivo.
+Por esta ordem, para os botões nunca apontarem para um arquivo que ainda não existe. Os instaladores não entram no Git: o GitHub só aceita 100 MB por arquivo.
 
 ## O que está em cada pasta
 

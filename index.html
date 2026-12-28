@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <title>Crystal World: Sparkbound</title>
-<meta name="claude:search" content="Landing page do jogo Crystal World: Sparkbound. Abre com a cinemática em anime em tela cheia, botão central de download e atalhos para a história e o trailer. Abaixo, a história em três cenas, um combinador de Sparks, a galeria dos oito mundos e a instalação no Windows.">
+<meta name="claude:search" content="Landing page do jogo Crystal World: Sparkbound. Abre com a cinemática em anime em tela cheia, botões de download para Windows e Linux e atalhos para a história e o trailer. Abaixo, a história em três cenas, um combinador de Sparks, a galeria dos oito mundos e a instalação no Windows e no Linux.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Aventura de ação em terceira pessoa para Windows. Capture Sparks, combine duas ou três na mesma rajada e devolva a luz a oito mundos de cristal.">
+<meta name="description" content="Aventura de ação em terceira pessoa para Windows e Linux. Capture Sparks, combine duas ou três na mesma rajada e devolva a luz a oito mundos de cristal.">
 <meta name="theme-color" content="#141a33">
 <link rel="canonical" href="https://miguelhasousa.github.io/Sparkbound-Webpage/">
 <!-- Prévia do link no WhatsApp, Discord e redes. Os endereços têm de ser completos: mudar aqui se o site mudar de lugar. -->
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://miguelhasousa.github.io/Sparkbound-Webpage/">
 <meta property="og:title" content="Crystal World: Sparkbound">
-<meta property="og:description" content="Capture Sparks, combine seus poderes e devolva a luz a um mundo de cristal. Aventura de ação para Windows.">
+<meta property="og:description" content="Capture Sparks, combine seus poderes e devolva a luz a um mundo de cristal. Aventura de ação para Windows e Linux.">
 <meta property="og:image" content="https://miguelhasousa.github.io/Sparkbound-Webpage/midia/previa.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -44,7 +44,10 @@
   <h1><small>Crystal World</small>Sparkbound</h1>
   <div class="acao">
     <p>Capture Sparks, combine seus poderes e devolva a luz a um mundo de cristal.</p>
-    <a class="botao" id="download" href="#baixar">Download<span>Windows 10 e 11, <b data-v="tamanho"></b></span></a>
+    <div class="sistemas">
+      <a class="botao" data-so="windows" href="#baixar">Windows<span>Download, <b data-v="windows.tamanho"></b></span></a>
+      <a class="botao" data-so="linux" href="#baixar">Linux<span>Download, <b data-v="linux.tamanho"></b></span></a>
+    </div>
     <div class="extras"><a class="fio" href="#historia">História</a><button class="fio" id="verTrailer" type="button">Ver o trailer</button></div>
   </div>
   <button class="pausa" id="pausa" type="button" aria-pressed="false">Pausar vídeo</button>
@@ -108,11 +111,19 @@
   <div class="oferta">
     <img src="midia/icone.png" alt="" width="128" height="128">
     <h2>Baixe e jogue</h2>
-    <p>Windows 10 ou 11 de 64 bits. Não precisa de senha de administrador nem de instalar mais nada.</p>
-    <a class="botao" id="download2" href="#baixar">Download<span>Versão <b data-v="versao"></b>, <b data-v="tamanho"></b></span></a>
+    <p>Windows 10 ou 11, ou Linux, em um computador de 64 bits. Não precisa de senha de administrador nem de instalar mais nada.</p>
+    <div class="sistemas">
+      <a class="botao" data-so="windows" href="#baixar">Windows<span>Versão <b data-v="versao"></b>, <b data-v="windows.tamanho"></b></span></a>
+      <a class="botao" data-so="linux" href="#baixar">Linux<span>Versão <b data-v="versao"></b>, <b data-v="linux.tamanho"></b></span></a>
+    </div>
     <p class="nota" id="nota" role="status" hidden></p>
   </div>
   <div class="passos">
+    <div class="seletor" role="group" aria-label="Instruções para">
+      <button type="button" data-ver="windows" aria-pressed="true">Windows</button>
+      <button type="button" data-ver="linux" aria-pressed="false">Linux</button>
+    </div>
+    <div data-passos="windows">
     <h3>Se o Windows mostrar um aviso azul</h3>
     <p>“O Windows protegeu o computador” aparece porque o instalador ainda não tem assinatura digital. Baixe o jogo só por esta página.</p>
     <div class="aviso" aria-hidden="true">
@@ -125,9 +136,27 @@
     <p>Instale a versão nova por cima. Seu progresso continua.</p>
     <details><summary>Conferir o arquivo (opcional)</summary>
       <p>No PowerShell, este comando tem de mostrar o mesmo SHA-256:</p>
-      <code>Get-FileHash .\<span data-v="arquivo"></span></code>
-      <code data-v="sha256"></code>
+      <code>Get-FileHash .\<span data-v="windows.arquivo"></span></code>
+      <code data-v="windows.sha256"></code>
     </details>
+    </div>
+    <div data-passos="linux">
+    <h3>Instale pelo terminal</h3>
+    <ol><li>Abra o terminal.</li><li>Cole este comando e aperte Enter. Se o arquivo não está em Downloads, troque a pasta.
+      <code>sh ~/Downloads/<span data-v="linux.arquivo"></span></code></li><li>O jogo aparece no menu de aplicativos, em Jogos.</li></ol>
+    <p class="pede">Pede uma placa de vídeo com Vulkan. Funciona em qualquer distribuição atual de 64 bits, sem <b>sudo</b>.</p>
+    <h3>Já tem o jogo?</h3>
+    <p>Rode o instalador novo do mesmo jeito. Seu progresso continua.</p>
+    <details><summary>Conferir o arquivo (opcional)</summary>
+      <p>No terminal, este comando tem de mostrar o mesmo SHA-256:</p>
+      <code>sha256sum ~/Downloads/<span data-v="linux.arquivo"></span></code>
+      <code data-v="linux.sha256"></code>
+    </details>
+    <details><summary>Desinstalar</summary>
+      <p>Seu progresso fica guardado.</p>
+      <code>sh ~/.local/opt/sparkbound/desinstalar.sh</code>
+    </details>
+    </div>
   </div>
 </section>
 </main>

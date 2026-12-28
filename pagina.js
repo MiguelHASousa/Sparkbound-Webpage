@@ -3,17 +3,27 @@ const $ = id => document.getElementById(id);
 const calmo = matchMedia("(prefers-reduced-motion: reduce)").matches || navigator.connection?.saveData;
 
 /* Versão e download */
-for (const e of document.querySelectorAll("[data-v]")) e.textContent = VERSAO[e.dataset.v];
-const windows = /Windows/.test(navigator.userAgent);
-for (const b of [$("download"), $("download2")]) {
-  if (VERSAO.url) b.href = VERSAO.url;
+for (const e of document.querySelectorAll("[data-v]")) e.textContent = e.dataset.v.split(".").reduce((v, k) => v[k], VERSAO);
+// O Android também se diz Linux, e o iPad diz-se Mac.
+const celular = /Android|iPhone|iPad|Mobile/.test(navigator.userAgent) || (/Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+const passos = so => {
+  for (const e of document.querySelectorAll("[data-passos]")) e.hidden = e.dataset.passos !== so;
+  for (const e of document.querySelectorAll("[data-ver]")) e.setAttribute("aria-pressed", e.dataset.ver === so);
+};
+passos(!celular && /Linux|X11|CrOS/.test(navigator.userAgent) ? "linux" : "windows");
+for (const b of document.querySelectorAll("[data-ver]")) b.onclick = () => passos(b.dataset.ver);
+for (const b of document.querySelectorAll("[data-so]")) {
+  const so = b.dataset.so, { url } = VERSAO[so];
+  if (url) b.href = url;
   b.addEventListener("click", ev => {
     const nota = $("nota");
     nota.hidden = false;
-    nota.textContent = !VERSAO.url ? "Protótipo: o instalador ainda não está publicado. Na página final, o download começa aqui."
-      : windows ? "O download começou. Se o Windows avisar, siga os passos desta página."
-      : "O jogo roda no Windows. Abra esta página em um computador para jogar.";
-    if (!VERSAO.url || !windows) ev.preventDefault();
+    nota.textContent = !url ? "Este instalador ainda não está publicado."
+      : celular ? "O jogo roda em computadores com Windows ou Linux. Abra esta página em um deles para jogar."
+      : so === "linux" ? "O download começou. Quando terminar, siga os passos desta página."
+      : "O download começou. Se o Windows avisar, siga os passos desta página.";
+    if (!url || celular) ev.preventDefault();
+    passos(so);
     $("baixar").scrollIntoView();
   });
 }
