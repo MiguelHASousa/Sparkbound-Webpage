@@ -35,7 +35,7 @@ Se mudar também o `index.html`, o `pagina.js` ou o `estilo.css`, subir o `?v=` 
 Tudo sai do repositório do jogo.
 
 - **Trailer:** `tools/trailer/gravar.sh final` e `tools/trailer/montar.sh`, com as sementes de `tools/trailer/roteiro.txt`. Para a página, o vídeo passa a 1080p, 30 fps e cerca de 44 MB, em dois passos do `ffmpeg`.
-- **Tiro e combo (`midia/combo.mp4`):** a cena `tests/Aula.tscn` do jogo, gravada com `--write-movie`. Não mostra valores de dano, que são do balanceamento: regravar só se mudarem os botões, o tempo da bandeja ou a distância da transformação.
+- **Tiro e combo (`midia/combo.mp4`):** a cena `tests/Aula.tscn` do jogo, gravada com `--write-movie`. As legendas não dizem valores de dano, só comparações; os números por cima dos alvos são os do jogo. Regravar se mudarem os botões, o tempo da bandeja, a distância da transformação ou o dano da Firelight, da Rock ou do Farol de Pedra.
 - **Android (`midia/android.mp4`):** `tools/filmar-android.sh`, com o jogo a correr no emulador ou num celular. O aviso de versão de teste e o "gravado em um emulador" saem quando já não forem verdade.
 - **Imagens de `mundos`:** `tools/trailer/gravar.sh site quartzo:1 ...` filma as mesmas cenas sem interface e tira dez fotografias por segundo. As dos mundos são recortes de 1600x808.
 - **Abertura e `historia`:** ramo `claude/abertura-figurino`, com `trailer/render.sh` e `trailer/monta_abertura.sh` (Blender 5.3). São os planos `v6`, `v7` e `va` da cinemática, em 16:9 e sem as barras de cinema.
