@@ -15,9 +15,9 @@ const VERSAO = {
     url: "https://github.com/MiguelHASousa/Sparkbound-Webpage/releases/download/v1.2.3/Sparkbound-Setup-1.2.3.run"
   },
   android: {
-    arquivo: "Sparkbound-1.2.1.apk",
+    arquivo: "Sparkbound-1.2.3.apk",
     tamanho: "122 MB",
-    sha256: "07bfea91c1023290840332185c179ba29f6d0de5184d01f40a4d56a69905b52e",
-    url: "https://github.com/MiguelHASousa/Sparkbound-Webpage/releases/download/v1.2.1/Sparkbound-1.2.1.apk"
+    sha256: "b3d43d6eb3da42f3d873f015753e0a55a8c0ff193fe478fb03a88b8b77e23e9c",
+    url: "https://github.com/MiguelHASousa/Sparkbound-Webpage/releases/download/v1.2.3/Sparkbound-1.2.3.apk"
   }
 };
