@@ -68,6 +68,10 @@ h1 small{display:block;font-size:.27em;color:#fff;margin-bottom:.12em;--traco:.3
 .escolha button.fora{opacity:.35}
 .escolha img{width:min(92px,100%)}
 .conta{font-size:16px;max-width:none}
+.aula{width:min(1000px,100%);display:grid;gap:22px;margin-top:clamp(24px,4vw,48px)}
+.aula>div{display:grid;justify-items:center;gap:6px}
+.aula h3{font-size:clamp(28px,3.4vw,42px)}
+.aula video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border-radius:24px}
 
 /* Mundos */
 .mundos{background:var(--tinta);color:#fff;padding-block:clamp(52px,6vw,90px)}
