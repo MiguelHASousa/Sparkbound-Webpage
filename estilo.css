@@ -73,6 +73,12 @@ h1 small{display:block;font-size:.27em;color:#fff;margin-bottom:.12em;--traco:.3
 .aula h3{font-size:clamp(28px,3.4vw,42px)}
 .aula video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border-radius:24px}
 
+/* No celular */
+.bolso{background:var(--tinta);color:#fff;display:grid;justify-items:center;gap:16px;text-align:center;padding:clamp(52px,6vw,90px) var(--lado)}
+.bolso h2{font-size:clamp(34px,5vw,60px)}
+.bolso video{display:block;width:min(1200px,100%);height:auto;aspect-ratio:20/9;background:#000;border-radius:24px;margin-top:12px}
+.passos .teste{background:var(--luz);padding:12px 16px;border-radius:14px;margin-bottom:20px}
+
 /* Mundos */
 .mundos{background:var(--tinta);color:#fff;padding-block:clamp(52px,6vw,90px)}
 .cabeca{display:flex;justify-content:space-between;align-items:end;gap:20px;padding:0 var(--lado) 26px}

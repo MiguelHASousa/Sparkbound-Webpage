@@ -6,11 +6,12 @@ const calmo = matchMedia("(prefers-reduced-motion: reduce)").matches || navigato
 for (const e of document.querySelectorAll("[data-v]")) e.textContent = e.dataset.v.split(".").reduce((v, k) => v[k], VERSAO);
 // O Android também se diz Linux, e o iPad diz-se Mac.
 const celular = /Android|iPhone|iPad|Mobile/.test(navigator.userAgent) || (/Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+const android = /Android/.test(navigator.userAgent);
 const passos = so => {
   for (const e of document.querySelectorAll("[data-passos]")) e.hidden = e.dataset.passos !== so;
   for (const e of document.querySelectorAll("[data-ver]")) e.setAttribute("aria-pressed", e.dataset.ver === so);
 };
-passos(!celular && /Linux|X11|CrOS/.test(navigator.userAgent) ? "linux" : "windows");
+passos(android ? "android" : !celular && /Linux|X11|CrOS/.test(navigator.userAgent) ? "linux" : "windows");
 for (const b of document.querySelectorAll("[data-ver]")) b.onclick = () => passos(b.dataset.ver);
 for (const b of document.querySelectorAll("[data-so]")) {
   const so = b.dataset.so, { url } = VERSAO[so];
@@ -19,10 +20,11 @@ for (const b of document.querySelectorAll("[data-so]")) {
     const nota = $("nota");
     nota.hidden = false;
     nota.textContent = !url ? "Este instalador ainda não está publicado."
-      : celular ? "O jogo roda em computadores com Windows ou Linux. Abra esta página em um deles para jogar."
+      : so === "android" ? android ? "O download começou. É uma versão de teste: leia os passos desta página antes de instalar." : "Este arquivo é para celulares Android. Abra esta página no celular, ou passe o arquivo para ele."
+      : celular ? `Este instalador é para computador.${android ? " No celular, use o botão Android." : " O jogo ainda não roda neste aparelho."}`
       : so === "linux" ? "O download começou. Quando terminar, siga os passos desta página."
       : "O download começou. Se o Windows avisar, siga os passos desta página.";
-    if (!url || celular) ev.preventDefault();
+    if (!url || celular && so !== "android") ev.preventDefault();
     passos(so);
     $("baixar").scrollIntoView();
   });

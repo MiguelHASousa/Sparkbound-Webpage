@@ -13,5 +13,11 @@ const VERSAO = {
     tamanho: "110 MB",
     sha256: "77f0adc2211d45a9fd3ab100a2cd8a4dade2d3734dfb2cf27a8a346977add501",
     url: "https://github.com/MiguelHASousa/Sparkbound-Webpage/releases/download/v1.1.0/Sparkbound-Setup-1.1.0.run"
+  },
+  android: {
+    arquivo: "Sparkbound-1.2.0.apk",
+    tamanho: "122 MB",
+    sha256: "",
+    url: ""
   }
 };

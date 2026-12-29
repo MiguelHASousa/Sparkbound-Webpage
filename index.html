@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <title>Crystal World: Sparkbound</title>
-<meta name="claude:search" content="Landing page do jogo Crystal World: Sparkbound. Abre com a cinemática em anime em tela cheia, botões de download para Windows e Linux e atalhos para a história e o trailer. Abaixo, a história em três cenas, um combinador de Sparks, a galeria dos oito mundos e a instalação no Windows e no Linux.">
+<meta name="claude:search" content="Landing page do jogo Crystal World: Sparkbound. Abre com a cinemática em anime em tela cheia, botões de download para Windows, Linux e Android (versão de teste) e atalhos para a história e o trailer. Abaixo, a história em três cenas, um combinador de Sparks, a galeria dos oito mundos o vídeo do jogo no Android e a instalação em cada sistema.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Aventura de ação em terceira pessoa para Windows e Linux. Capture Sparks, combine duas ou três na mesma rajada e devolva a luz a oito mundos de cristal.">
+<meta name="description" content="Aventura de ação em terceira pessoa para Windows e Linux, com versão de teste para Android. Capture Sparks, combine duas ou três na mesma rajada e devolva a luz a oito mundos de cristal.">
 <meta name="theme-color" content="#141a33">
 <link rel="canonical" href="https://miguelhasousa.github.io/Sparkbound-Webpage/">
 <!-- Prévia do link no WhatsApp, Discord e redes. Os endereços têm de ser completos: mudar aqui se o site mudar de lugar. -->
@@ -14,7 +14,7 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://miguelhasousa.github.io/Sparkbound-Webpage/">
 <meta property="og:title" content="Crystal World: Sparkbound">
-<meta property="og:description" content="Capture Sparks, combine seus poderes e devolva a luz a um mundo de cristal. Aventura de ação para Windows e Linux.">
+<meta property="og:description" content="Capture Sparks, combine seus poderes e devolva a luz a um mundo de cristal. Aventura de ação para Windows e Linux, com versão de teste para Android.">
 <meta property="og:image" content="https://miguelhasousa.github.io/Sparkbound-Webpage/midia/previa.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -47,6 +47,7 @@
     <div class="sistemas">
       <a class="botao" data-so="windows" href="#baixar">Windows<span>Download, <b data-v="windows.tamanho"></b></span></a>
       <a class="botao" data-so="linux" href="#baixar">Linux<span>Download, <b data-v="linux.tamanho"></b></span></a>
+      <a class="botao" data-so="android" href="#baixar">Android<span>Versão de teste, <b data-v="android.tamanho"></b></span></a>
     </div>
     <div class="extras"><a class="fio" href="#historia">História</a><button class="fio" id="verTrailer" type="button">Ver o trailer</button></div>
   </div>
@@ -112,14 +113,22 @@
   </div>
 </section>
 
+<section class="bolso" id="android">
+  <h2>Agora também no celular</h2>
+  <p>Ande com o polegar esquerdo, mire com o direito e lance com um toque. Os botões mudam quando você plana, monta ou nada.</p>
+  <video controls playsinline preload="none" poster="midia/android.jpg" src="midia/android.mp4" width="1920" height="864" aria-label="O jogo no Android, controlado por toques na tela"></video>
+  <p class="conta">Gravado em um emulador de Android. A fluidez muda de um aparelho para outro.</p>
+</section>
+
 <section class="baixar" id="baixar">
   <div class="oferta">
     <img src="midia/icone.png" alt="" width="128" height="128">
     <h2>Baixe e jogue</h2>
-    <p>Windows 10 ou 11, ou Linux, em um computador de 64 bits. Não precisa de senha de administrador nem de instalar mais nada.</p>
+    <p>Windows 10 ou 11, ou Linux, em um computador de 64 bits. Não precisa de senha de administrador nem de instalar mais nada. Para Android há uma versão de teste.</p>
     <div class="sistemas">
       <a class="botao" data-so="windows" href="#baixar">Windows<span>Versão <b data-v="versao"></b>, <b data-v="windows.tamanho"></b></span></a>
       <a class="botao" data-so="linux" href="#baixar">Linux<span>Versão <b data-v="versao"></b>, <b data-v="linux.tamanho"></b></span></a>
+      <a class="botao" data-so="android" href="#baixar">Android<span>Versão de teste, <b data-v="android.tamanho"></b></span></a>
     </div>
     <p class="nota" id="nota" role="status" hidden></p>
   </div>
@@ -127,6 +136,7 @@
     <div class="seletor" role="group" aria-label="Instruções para">
       <button type="button" data-ver="windows" aria-pressed="true">Windows</button>
       <button type="button" data-ver="linux" aria-pressed="false">Linux</button>
+      <button type="button" data-ver="android" aria-pressed="false">Android</button>
     </div>
     <div data-passos="windows">
     <h3>Se o Windows mostrar um aviso azul</h3>
@@ -160,6 +170,19 @@
     <details><summary>Desinstalar</summary>
       <p>Seu progresso fica guardado.</p>
       <code>sh ~/.local/opt/sparkbound/desinstalar.sh</code>
+    </details>
+    </div>
+    <div data-passos="android">
+    <p class="teste"><b>Versão de teste.</b> Por enquanto só foi experimentada em um emulador. Em alguns celulares pode não abrir, travar, esquentar ou ficar lenta.</p>
+    <h3>Instale pelo próprio celular</h3>
+    <ol><li>Abra esta página no celular e toque em <b>Android</b>.</li><li>Abra o arquivo baixado. O Android vai pedir para permitir apps desta fonte: permita só para o navegador que você usou.</li><li>Toque em <b>Instalar</b>. Se o Play Protect avisar que não conhece o app, é porque ele não vem da Play Store. Baixe o jogo só por esta página.</li></ol>
+    <p class="pede">Pede Android 7 ou mais novo, de 64 bits, com Vulkan. Se ficar lento, baixe o nível em Opções, Gráficos.</p>
+    <h3>Já tem o jogo?</h3>
+    <p>Instale a versão nova por cima e seu progresso continua. Desinstalar apaga o progresso, e ele não passa do computador para o celular.</p>
+    <details><summary>Conferir o arquivo (opcional)</summary>
+      <p>O SHA-256 do arquivo tem de ser este:</p>
+      <code data-v="android.arquivo"></code>
+      <code data-v="android.sha256"></code>
     </details>
     </div>
   </div>
