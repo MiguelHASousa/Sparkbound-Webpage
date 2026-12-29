@@ -1,18 +1,18 @@
 // O único ficheiro a mudar quando sai uma versão nova.
 // url vazia = instalador ainda não publicado: o botão leva às instruções e avisa.
 const VERSAO = {
-  versao: "1.2.0",
+  versao: "1.2.1",
   windows: {
-    arquivo: "Sparkbound-Setup-1.2.0.exe",
+    arquivo: "Sparkbound-Setup-1.2.1.exe",
     tamanho: "116 MB",
-    sha256: "92bd4122b146fd30e2e34b931a4c1a91c956cef94f7b523140465b25ee9bae00",
-    url: "https://github.com/MiguelHASousa/Sparkbound-Webpage/releases/download/v1.2.0/Sparkbound-Setup-1.2.0.exe"
+    sha256: "5f4bb0afd4a8fda8c7b8282e7b177c621d130a26fae986621dd99a88e4cef5eb",
+    url: "https://github.com/MiguelHASousa/Sparkbound-Webpage/releases/download/v1.2.1/Sparkbound-Setup-1.2.1.exe"
   },
   linux: {
-    arquivo: "Sparkbound-Setup-1.2.0.run",
+    arquivo: "Sparkbound-Setup-1.2.1.run",
     tamanho: "110 MB",
-    sha256: "98f12db0d9637a190f574795c36667935e7e8be6d91bd4c4ac84d064d50935c2",
-    url: "https://github.com/MiguelHASousa/Sparkbound-Webpage/releases/download/v1.2.0/Sparkbound-Setup-1.2.0.run"
+    sha256: "96aa237772a39a724ff593832e4e67ac0adc356b7eeacf8cae50a37ee8b30e14",
+    url: "https://github.com/MiguelHASousa/Sparkbound-Webpage/releases/download/v1.2.1/Sparkbound-Setup-1.2.1.run"
   },
   android: {
     arquivo: "Sparkbound-1.2.0.apk",
