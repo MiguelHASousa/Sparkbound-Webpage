@@ -19,6 +19,8 @@ npx serve .
 
 Por esta ordem, para os botões nunca apontarem para um arquivo que ainda não existe. Os instaladores não entram no Git: o GitHub só aceita 100 MB por arquivo.
 
+Se mudar também o `index.html`, o `pagina.js` ou o `estilo.css`, subir o `?v=` dos três no `index.html`: o navegador guarda-os uns dez minutos, e uma página nova com o código antigo deixa os botões mortos.
+
 ## O que está em cada pasta
 
 | Pasta | Conteúdo |
