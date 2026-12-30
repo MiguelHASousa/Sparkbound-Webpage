@@ -40,6 +40,11 @@ h1 small{display:block;font-size:.27em;color:#fff;margin-bottom:.12em;--traco:.3
 .fio:hover{background:var(--tinta)}
 .pausa{position:absolute;right:var(--lado);bottom:18px;border:0;border-radius:99px;padding:0 16px;background:rgb(20 26 51/.72);color:#fff;font-size:14px}
 
+/* Aviso de beta, junto dos botões de download */
+.beta{background:var(--tinta);color:#fff;border-radius:20px;padding:18px 22px;max-width:600px}
+.beta b{display:inline-block;padding:3px 10px;margin-right:4px;border-radius:99px;background:var(--luz);color:var(--tinta);font-weight:inherit}
+.acao .beta{background:rgb(20 26 51/.78);padding:8px 18px 8px 10px;font-size:17px;text-shadow:none}
+
 /* História: a luz, o silêncio e a faísca */
 .ato{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:center;background:var(--fundo);color:#fff}
 .ato>img{width:100%;height:100%;min-height:clamp(300px,42vw,640px);object-fit:cover}

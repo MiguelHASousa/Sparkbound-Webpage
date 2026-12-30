@@ -24,7 +24,7 @@
 <link rel="icon" href="midia/icone.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@500;700;900&display=swap">
-<link rel="stylesheet" href="estilo.css?v=2">
+<link rel="stylesheet" href="estilo.css?v=3">
 </head>
 <body>
 
@@ -49,6 +49,7 @@
       <a class="botao" data-so="linux" href="#baixar">Linux<span>Download, <b data-v="linux.tamanho"></b></span></a>
       <a class="botao" data-so="android" href="#baixar">Android<span>Versão de teste, <b data-v="android.tamanho"></b></span></a>
     </div>
+    <p class="beta"><b>Beta</b> O jogo ainda está crescendo. A versão 1.3.0 pede um novo jogo.</p>
     <div class="extras"><a class="fio" href="#historia">História</a><button class="fio" id="verTrailer" type="button">Ver o trailer</button></div>
   </div>
   <button class="pausa" id="pausa" type="button" aria-pressed="false">Pausar vídeo</button>
@@ -71,8 +72,8 @@
   <div class="ato faisca">
     <img src="historia/firelight.jpg" alt="O Caster sorri para Firelight, uma pequena Spark que brilha no escuro" loading="lazy" width="1920" height="1080">
     <div>
-      <p>Você chega sem saber de nada disso. Encontra uma manopla numa gruta apagada e, logo adiante, uma pequena luz que ainda brilha: Firelight, a sua primeira Spark.</p>
-      <p>A partir dali, cada gruta acesa devolve um pedaço da canção.</p>
+      <p>Você acorda no Santuário do Primeiro Coro, sem saber de nada disso. Aprende a equipar um colete e a escalar. Só depois recebe a manopla e, com ela, uma pequena luz que ainda brilha: Firelight, a sua primeira Spark.</p>
+      <p>Dali você segue para a Pedreira Adormecida, a primeira dungeon, onde captura o Rock. E cada gruta acesa devolve um pedaço da canção.</p>
       <p class="fim">Falta só a última nota. E alguém não quer que você a cante.</p></div>
   </div>
 </section>
@@ -130,6 +131,8 @@
       <a class="botao" data-so="linux" href="#baixar">Linux<span>Versão <b data-v="versao"></b>, <b data-v="linux.tamanho"></b></span></a>
       <a class="botao" data-so="android" href="#baixar">Android<span>Versão de teste, <b data-v="android.tamanho"></b></span></a>
     </div>
+    <div class="beta"><h3><b>Beta</b> O jogo ainda está crescendo</h3>
+      <p>Ele está em beta, por isso qualquer atualização pode pedir que você comece um novo jogo. A 1.3.0 pede: a aventura agora começa em outro lugar, e vale a pena vê-la desde o início.</p></div>
     <p class="nota" id="nota" role="status" hidden></p>
   </div>
   <div class="passos">
@@ -148,7 +151,7 @@
     </div>
     <ol><li>Clique em <b>Mais informações</b>.</li><li>Clique em <b>Executar assim mesmo</b>.</li></ol>
     <h3>Já tem o jogo?</h3>
-    <p>Instale a versão nova por cima. Seu progresso continua.</p>
+    <p>Instale a versão nova por cima. A 1.3.0 pede que você comece um novo jogo.</p>
     <details><summary>Conferir o arquivo (opcional)</summary>
       <p>No PowerShell, este comando tem de mostrar o mesmo SHA-256:</p>
       <code>Get-FileHash .\<span data-v="windows.arquivo"></span></code>
@@ -161,7 +164,7 @@
       <code>sh ~/Downloads/<span data-v="linux.arquivo"></span></code></li><li>O jogo aparece no menu de aplicativos, em Jogos.</li></ol>
     <p class="pede">Pede uma placa de vídeo com Vulkan. Funciona em qualquer distribuição atual de 64 bits, sem <b>sudo</b>.</p>
     <h3>Já tem o jogo?</h3>
-    <p>Rode o instalador novo do mesmo jeito. Seu progresso continua.</p>
+    <p>Rode o instalador novo do mesmo jeito. A 1.3.0 pede que você comece um novo jogo.</p>
     <details><summary>Conferir o arquivo (opcional)</summary>
       <p>No terminal, este comando tem de mostrar o mesmo SHA-256:</p>
       <code>sha256sum ~/Downloads/<span data-v="linux.arquivo"></span></code>
@@ -178,7 +181,7 @@
     <ol><li>Abra esta página no celular e toque em <b>Android</b>.</li><li>Abra o arquivo baixado. O Android vai pedir para permitir apps desta fonte: permita só para o navegador que você usou.</li><li>Toque em <b>Instalar</b>. Se o Play Protect avisar que não conhece o app, é porque ele não vem da Play Store. Baixe o jogo só por esta página.</li></ol>
     <p class="pede">Pede Android 7 ou mais novo, de 64 bits, com Vulkan. Se ficar lento, baixe o nível em Opções, Gráficos.</p>
     <h3>Já tem o jogo?</h3>
-    <p>Instale a versão nova por cima e seu progresso continua. Desinstalar apaga o progresso, e ele não passa do computador para o celular.</p>
+    <p>Instale a versão nova por cima. A 1.3.0 pede que você comece um novo jogo. Desinstalar apaga o progresso, e ele não passa do computador para o celular.</p>
     <details><summary>Conferir o arquivo (opcional)</summary>
       <p>O SHA-256 do arquivo tem de ser este:</p>
       <code data-v="android.arquivo"></code>
@@ -197,7 +200,7 @@
 <dialog id="cinema" aria-label="Trailer de Sparkbound"><button type="button" id="fechar">Fechar</button><video id="trailer" controls playsinline preload="none" poster="mundos/elenco.jpg"></video></dialog>
 
 
-<script src="versao.js?v=2"></script>
-<script src="pagina.js?v=2"></script>
+<script src="versao.js?v=3"></script>
+<script src="pagina.js?v=3"></script>
 </body>
 </html>

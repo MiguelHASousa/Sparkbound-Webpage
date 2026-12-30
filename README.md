@@ -15,7 +15,8 @@ npx serve .
    ```
    gh release create vX.Y.Z Sparkbound-Setup-X.Y.Z.exe Sparkbound-Setup-X.Y.Z.exe.sha256 Sparkbound-Setup-X.Y.Z.run Sparkbound-Setup-X.Y.Z.run.sha256 Sparkbound-X.Y.Z.apk Sparkbound-X.Y.Z.apk.sha256 --title "Sparkbound X.Y.Z"
    ```
-2. Atualizar o `versao.js`: o número e, para cada sistema, nome do arquivo, tamanho, SHA-256 e link. Nada mais na página muda.
+2. Atualizar o `versao.js`: o número e, para cada sistema, nome do arquivo, tamanho, SHA-256 e link.
+3. Rever o aviso de beta no `index.html`: diz se a versão pede um novo jogo, em cima e na seção Instalar, e outra vez em "Já tem o jogo?" de cada sistema.
 
 Por esta ordem, para os botões nunca apontarem para um arquivo que ainda não existe. Os instaladores não entram no Git: o GitHub só aceita 100 MB por arquivo.
 
