@@ -24,7 +24,7 @@
 <link rel="icon" href="midia/icone.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@500;700;900&display=swap">
-<link rel="stylesheet" href="estilo.css?v=5">
+<link rel="stylesheet" href="estilo.css?v=6">
 </head>
 <body>
 
@@ -49,7 +49,7 @@
       <a class="botao" data-so="linux" href="#baixar">Linux<span>Download, <b data-v="linux.tamanho"></b></span></a>
       <a class="botao" data-so="android" href="#baixar">Android<span>Versão de teste, <b data-v="android.tamanho"></b></span></a>
     </div>
-    <p class="beta"><b>Beta</b> O jogo ainda está crescendo. Quem vem da 1.2.3 ou anterior começa um novo jogo; quem já está na 1.3.0 continua.</p>
+    <p class="beta"><b>Beta</b> O jogo ainda está crescendo. Quem vem da 1.2.3 ou anterior começa um novo jogo; quem já está na 1.3.0 ou mais nova continua.</p>
     <div class="extras"><a class="fio" href="#historia">História</a><button class="fio" id="verTrailer" type="button">Ver o trailer</button></div>
   </div>
   <button class="pausa" id="pausa" type="button" aria-pressed="false">Pausar vídeo</button>
@@ -132,7 +132,7 @@
       <a class="botao" data-so="android" href="#baixar">Android<span>Versão de teste, <b data-v="android.tamanho"></b></span></a>
     </div>
     <div class="beta"><h3><b>Beta</b> O jogo ainda está crescendo</h3>
-      <p>Ele está em beta, por isso qualquer atualização pode pedir que você comece um novo jogo. Quem vem da 1.2.3 ou anterior precisa: a aventura agora começa em outro lugar, e vale a pena vê-la desde o início. Quem já joga a 1.3.0 continua de onde parou.</p></div>
+      <p>Ele está em beta, por isso qualquer atualização pode pedir que você comece um novo jogo. Quem vem da 1.2.3 ou anterior precisa: a aventura agora começa em outro lugar, e vale a pena vê-la desde o início. Quem já joga a 1.3.0 ou mais nova continua de onde parou.</p></div>
     <p class="nota" id="nota" role="status" hidden></p>
   </div>
   <div class="passos">
@@ -151,7 +151,7 @@
     </div>
     <ol><li>Clique em <b>Mais informações</b>.</li><li>Clique em <b>Executar assim mesmo</b>.</li></ol>
     <h3>Já tem o jogo?</h3>
-    <p>Instale a versão nova por cima. Da 1.3.0, você continua de onde parou; da 1.2.3 ou anterior, começa um novo jogo.</p>
+    <p>Instale a versão nova por cima. Da 1.3.0 ou mais nova, você continua de onde parou; da 1.2.3 ou anterior, começa um novo jogo.</p>
     <details><summary>Conferir o arquivo (opcional)</summary>
       <p>No PowerShell, este comando tem de mostrar o mesmo SHA-256:</p>
       <code>Get-FileHash .\<span data-v="windows.arquivo"></span></code>
@@ -164,7 +164,7 @@
       <code>sh ~/Downloads/<span data-v="linux.arquivo"></span></code></li><li>O jogo aparece no menu de aplicativos, em Jogos.</li></ol>
     <p class="pede">Pede uma placa de vídeo com Vulkan. Funciona em qualquer distribuição atual de 64 bits, sem <b>sudo</b>.</p>
     <h3>Já tem o jogo?</h3>
-    <p>Rode o instalador novo do mesmo jeito. Da 1.3.0, você continua de onde parou; da 1.2.3 ou anterior, começa um novo jogo.</p>
+    <p>Rode o instalador novo do mesmo jeito. Da 1.3.0 ou mais nova, você continua de onde parou; da 1.2.3 ou anterior, começa um novo jogo.</p>
     <details><summary>Conferir o arquivo (opcional)</summary>
       <p>No terminal, este comando tem de mostrar o mesmo SHA-256:</p>
       <code>sha256sum ~/Downloads/<span data-v="linux.arquivo"></span></code>
@@ -181,7 +181,7 @@
     <ol><li>Abra esta página no celular e toque em <b>Android</b>.</li><li>Abra o arquivo baixado. O Android vai pedir para permitir apps desta fonte: permita só para o navegador que você usou.</li><li>Toque em <b>Instalar</b>. Se o Play Protect avisar que não conhece o app, é porque ele não vem da Play Store. Baixe o jogo só por esta página.</li></ol>
     <p class="pede">Pede Android 7 ou mais novo, de 64 bits, com Vulkan. Se ficar lento, baixe o nível em Opções, Gráficos.</p>
     <h3>Já tem o jogo?</h3>
-    <p>Instale a versão nova por cima. Da 1.3.0, você continua de onde parou; da 1.2.3 ou anterior, começa um novo jogo. Desinstalar apaga o progresso, e ele não passa do computador para o celular.</p>
+    <p>Instale a versão nova por cima. Da 1.3.0 ou mais nova, você continua de onde parou; da 1.2.3 ou anterior, começa um novo jogo. Desinstalar apaga o progresso, e ele não passa do computador para o celular.</p>
     <details><summary>Conferir o arquivo (opcional)</summary>
       <p>O SHA-256 do arquivo tem de ser este:</p>
       <code data-v="android.arquivo"></code>
@@ -200,7 +200,7 @@
 <dialog id="cinema" aria-label="Trailer de Sparkbound"><button type="button" id="fechar">Fechar</button><video id="trailer" controls playsinline preload="none" poster="mundos/elenco.jpg"></video></dialog>
 
 
-<script src="versao.js?v=5"></script>
-<script src="pagina.js?v=5"></script>
+<script src="versao.js?v=6"></script>
+<script src="pagina.js?v=6"></script>
 </body>
 </html>
